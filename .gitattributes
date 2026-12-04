@@ -1,0 +1,18 @@
+# Repository language classification; no runtime or line-ending changes.
+
+# First-party source and authored configuration (GitHub Linguist).
+*.js linguist-language=JavaScript linguist-detectable -linguist-documentation
+*.mjs linguist-language=JavaScript linguist-detectable -linguist-documentation
+*.cjs linguist-language=JavaScript linguist-detectable -linguist-documentation
+*.html linguist-language=HTML linguist-detectable -linguist-documentation
+*.css linguist-language=CSS linguist-detectable -linguist-documentation
+*.yml linguist-language=YAML linguist-detectable -linguist-documentation
+*.yaml linguist-language=YAML linguist-detectable -linguist-documentation
+
+# Generated output, dependency code and non-source data.
+/docs/vendor/** linguist-vendored
+/package-lock.json linguist-generated
+/readme-assets/** linguist-documentation
+
+# JSON data is omitted from language statistics.
+*.json -linguist-detectable

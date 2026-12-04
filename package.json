@@ -1,0 +1,12 @@
+{
+  "name": "mpadmin-preview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "test:ui": "node tools/preview-ui.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
